@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{background:#f6d400;color:#f4f4f5;font-family:'Inter Tight',sans-serif}
+.bg-deep{color:#0d0d0d}
+.script{font-family:Caveat,cursive}
+.card{@apply rounded-3xl border border-white/10 bg-ink p-5}
+.btn{@apply rounded-lg border border-white/10 px-3 py-1.5 text-sm hover:bg-white/10}
+.field{@apply rounded-lg border border-white/10 bg-black/40 px-3 py-1.5 text-sm [color-scheme:dark]}
+.mono{font-family:'JetBrains Mono',monospace}
